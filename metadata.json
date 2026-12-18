@@ -1,0 +1,8 @@
+{
+  "name": "Remix وب‌اپلیکیشن دبیرستان دخترانه سادات",
+  "description": "سامانه جامع، آموزشی و اطلاع‌رسانی دبیرستان دخترانه سادات (دوره اول) شهر اصفهان شامل اخبار، گالری تصاویر، افتخارات، ثبت‌نام، پنل دانش‌آموزی و پنل مدیریت مدرسه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
